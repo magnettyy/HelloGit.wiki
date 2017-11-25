@@ -1,6 +1,6 @@
 git command
 
-git clone
+git clone / ローカルにコピーを作る
 
 git branch
 
@@ -10,7 +10,7 @@ git add
 
 git status
 
-git commit
+git commit / コミットする
 
 git log
 
